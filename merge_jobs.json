@@ -1,0 +1,12 @@
+{
+  "jobs": [
+    {
+      "output": "all_queries.sql",
+      "inputs": [
+        "01_base.sql",
+        "02_join_customer.sql",
+        "03_final.sql"
+      ]
+    }
+  ]
+}
